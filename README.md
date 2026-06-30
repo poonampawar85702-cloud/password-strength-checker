@@ -1,2 +1,2 @@
 # password-strength-checker
-Password strength cecker projrct
+Password strength cecker project
